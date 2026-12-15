@@ -1,1 +1,0 @@
-Learning advanced Git commands.
