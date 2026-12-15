@@ -1,1 +1,3 @@
-Git enables teamwork in semiconductor design projects.
+
+Git is essential for collaborative VLSI development.
+>>>>>>> conflict-branch-A
